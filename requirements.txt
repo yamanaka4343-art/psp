@@ -1,0 +1,11 @@
+discord.py>=2.4.0
+aiohttp>=3.9.0
+python-dotenv>=1.0.0
+cryptography>=42.0.0
+# PayPay 決済 (paypaython) 用 — 自販機 Bot と同じ依存
+requests
+pkce
+curl-cffi
+pytz
+# tools/mitm_feed.py を使うとき (別プロセスで mitmdump 下に入る)
+# pip install mitmproxy>=10.0.0  httpx>=0.27.0
